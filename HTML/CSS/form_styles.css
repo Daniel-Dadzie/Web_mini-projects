@@ -1,0 +1,120 @@
+/* styling */
+
+/* css variable */
+:root {
+    --background: rgb(247, 16, 143);
+    --border: rgb(244, 28, 100);
+    --padding-normal:10px;
+}
+
+*{
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: aliceblue;
+}
+
+.login-header {
+    padding: var(--padding-normal);
+    border-bottom: var(--border);
+    background-color: var(--background);
+    text-align: center;
+
+}
+
+.login-box{
+    position: relative;
+    /* Box model */
+    width: 50%;
+    /* padding: 20PX; */
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    box-shadow: 1px 2px  4px #555555;
+
+    background-color: antiquewhite;
+}
+
+.login-body {
+    padding: var(--padding-normal);
+
+}
+
+input {
+    display: inline-block;
+    width: 100%;
+    border-radius: 5px;
+    height: 35px;
+    border: 0;
+   
+    }
+   
+input[type="checkbox"]{
+    position: relative;
+    /* height: 45px; */
+    left: -42px;
+    top: 19px;
+    height: 15px;
+    /* outline: none; */
+}
+input:focus{
+     outline: 1px solid #ccc;
+}
+
+input[type="submit"]{
+    margin-top: 10px;
+    background-color: var(--background);
+    border: 1px solid var(--border);
+    padding: 10px;
+}
+input[type="submit"]:hover{
+    background-color: aquamarine;
+}
+
+a{
+    text-decoration: none;
+}
+/* a:link {
+    color:red;
+} */
+a:hover{
+    color: cornflowerblue;
+}
+a:active{
+    color:rgb(186, 7, 67);
+}
+a:visited{
+    color: greenyellow;
+}
+
+.top-circle,
+.bottom-circle {
+    width: 50px;
+    height: 50px;
+    background-color: red;
+    position: absolute;
+    
+    border-radius: 50%;
+}
+
+.top-circle {
+    top: -25px;
+    right: -25px;
+    
+}
+.bottom-circle {
+    left: -25px;
+    bottom: -25px;
+}
+
+.login-footer{
+    padding: 10px;
+    border-top: 1px solid var(--border);
+    text-align: center;
+}
+
+@media (max-height: 3500px)
